@@ -5,8 +5,8 @@ A Data Mining project analyzing the **Songs Normalize** (Spotify) dataset using 
 Submitted for **Data Mining-II**, Shyama Prasad Mukherji College (For Women), University of Delhi.
 
 **Group:**
-- Alankriti Jain — 22/1070
 - Riya — 22/1475
+- Alankriti Jain — 22/1070
 - Manasvi Arora — 22/1507
 - Archi Aggarwal — 22/1715
 
